@@ -10,12 +10,12 @@ concurrency:
 
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths-ignore:
       - '**.md'
       - 'LICENSE'
   pull_request:
-    branches: [master]
+    branches: [main]
     paths-ignore:
       - '**.md'
       - 'LICENSE'
